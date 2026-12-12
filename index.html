@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#171827">
+<title>一村灯火 · 林家村十二夜</title>
+<meta name="description" content="一个会入冬的像素山村。十二夜，十二户，最后一盏灯要留给谁？">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='11' y='2' width='10' height='28' fill='%23ffd870'/%3E%3Cellipse cx='16' cy='14' rx='13' ry='11' fill='%23f54121'/%3E%3Cellipse cx='16' cy='14' rx='6' ry='11' fill='%23ffa42a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+ <div id="world">
+  <canvas id="view" width="720" height="405" aria-label="青州府林家村，稻田在左，井和柴场在右"></canvas>
+  <div class="shade"></div>
+  <div id="zones"></div>
+ </div>
+ <div id="hud">
+  <header>
+   <div id="identity"><h1>一村灯火<span>大乾</span></h1><div id="date"></div></div>
+   <div id="supplies" class="plate"></div>
+   <nav id="tools" aria-label="游戏选项"></nav>
+  </header>
+  <div id="bottom"></div>
+ </div>
+ <aside id="photo" hidden></aside>
+ <div id="notice" aria-live="polite"></div>
+ <div id="veil" hidden><section id="panel" class="plate panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
+</main>
+<script src="land.js"></script>
+<script src="village.js"></script>
+<script src="pixel.js"></script>
+<script src="music.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
